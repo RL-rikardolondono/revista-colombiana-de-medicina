@@ -129,8 +129,8 @@
   }
 
   // ---------- Armazón ----------
-  var LOGO = '<svg viewBox="0 0 64 64" width="42" height="42" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#0B4F8A"/><path d="M32 14v36M14 32h36" stroke="#14A38B" stroke-width="9" stroke-linecap="round"/><circle cx="32" cy="32" r="5" fill="#FFFFFF"/></svg>';
-  var SKY = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="22" height="22" aria-hidden="true"><rect x="4" y="4" width="192" height="192" rx="46" fill="#0B4F8A"/><g stroke="#FFFFFF" stroke-linecap="round"><polygon points="100,42 150.2,71 150.2,129 100,158 49.8,129 49.8,71" fill="none" stroke-opacity=".35" stroke-width="4"/><path d="M100 100L100 42M100 100L150.2 71M100 100L150.2 129M100 100L100 158M100 100L49.8 129M100 100L49.8 71" stroke-width="6"/></g><g fill="#FFFFFF"><circle cx="150.2" cy="71" r="10"/><circle cx="150.2" cy="129" r="10"/><circle cx="100" cy="158" r="10"/><circle cx="49.8" cy="129" r="10"/><circle cx="49.8" cy="71" r="10"/></g><circle cx="100" cy="42" r="13" fill="#14A38B"/><circle cx="100" cy="100" r="20" fill="#14A38B"/></svg>';
+  var LOGO = '<svg viewBox="0 0 64 64" width="42" height="42" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#0B508B"/><path d="M32 14v36M14 32h36" stroke="#1866B0" stroke-width="9" stroke-linecap="round"/><circle cx="32" cy="32" r="5" fill="#FFFFFF"/></svg>';
+  var SKY = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="22" height="22" aria-hidden="true"><rect x="4" y="4" width="192" height="192" rx="46" fill="#0B508B"/><g stroke="#FFFFFF" stroke-linecap="round"><polygon points="100,42 150.2,71 150.2,129 100,158 49.8,129 49.8,71" fill="none" stroke-opacity=".35" stroke-width="4"/><path d="M100 100L100 42M100 100L150.2 71M100 100L150.2 129M100 100L100 158M100 100L49.8 129M100 100L49.8 71" stroke-width="6"/></g><g fill="#FFFFFF"><circle cx="150.2" cy="71" r="10"/><circle cx="150.2" cy="129" r="10"/><circle cx="100" cy="158" r="10"/><circle cx="49.8" cy="129" r="10"/><circle cx="49.8" cy="71" r="10"/></g><circle cx="100" cy="42" r="13" fill="#1866B0"/><circle cx="100" cy="100" r="20" fill="#1866B0"/></svg>';
   var MENU = [['numero', '/#numero', 'Número actual'], ['archivo', '/archivo/', 'Archivo'], ['autores', '/#autores', 'Para autores'], ['enviar', '/enviar/', 'Enviar artículo'], ['politicas', '/politicas/', 'Políticas'], ['comite', '/#comite', 'Comité'], ['servicios', '/#servicios', 'Formación']];
 
   function cabecera(s) {
@@ -171,7 +171,7 @@
       '<meta property="og:image" content="' + SITIO + '/assets/img/compartir.png">\n' +
       '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n' +
       '<meta name="twitter:card" content="summary_large_image">\n' +
-      '<meta name="theme-color" content="#0B4F8A">\n' +
+      '<meta name="theme-color" content="#0B508B">\n' +
       '<link rel="icon" href="/assets/img/icono.svg" type="image/svg+xml">\n' +
       '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
       '<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">\n' +

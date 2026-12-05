@@ -1,8 +1,8 @@
 /* Revista Colombiana de Medicina — estilos (paleta SkyNet Genesis / FamilIA Salud) */
 :root{
-  --azul:#0B4F8A;--azul2:#1867B0;--verde:#14A38B;--verde-osc:#0E8571;--wa:#1F8A4C;
+  --azul:#0B508B;--azul2:#1866B0;--verde:#1866B0;--verde-osc:#13599C;--wa:#1F8A4C;
   --fondo:#F4F8FB;--sup:#FFFFFF;--texto:#1C2B39;--suave:#5D6B78;--borde:#DCE5EE;
-  --azul-claro:#E8F1FA;--verde-claro:#E3F6F2;--sombra:0 2px 14px rgba(11,79,138,.08)
+  --azul-claro:#E8F1FA;--verde-claro:#E8F1FA;--sombra:0 2px 14px rgba(11,79,138,.08)
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}

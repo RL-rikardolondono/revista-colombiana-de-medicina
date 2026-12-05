@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--azul:#0B4F8A;--azul2:#1867B0;--verde:#14A38B;--verde-osc:#0E8571;--wa:#1F8A4C;--fondo:#F4F8FB;--sup:#fff;--texto:#1C2B39;--suave:#5D6B78;--borde:#DCE5EE;--azul-claro:#E8F1FA;--verde-claro:#E3F6F2;--rojo:#C0392B}
+:root{--azul:#0B508B;--azul2:#1866B0;--verde:#1866B0;--verde-osc:#13599C;--wa:#1F8A4C;--fondo:#F4F8FB;--sup:#fff;--texto:#1C2B39;--suave:#5D6B78;--borde:#DCE5EE;--azul-claro:#E8F1FA;--verde-claro:#E8F1FA;--rojo:#C0392B}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.55 'Public Sans',system-ui,sans-serif}
 h1,h2,h3{font-family:'Barlow Condensed',system-ui,sans-serif;line-height:1.15;margin:.2em 0 .5em}
@@ -60,7 +60,7 @@ ol li{margin-bottom:6px}
 </head>
 <body>
 <header class="barra"><div class="in">
-  <svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#0B4F8A"/><path d="M32 14v36M14 32h36" stroke="#14A38B" stroke-width="9" stroke-linecap="round"/><circle cx="32" cy="32" r="5" fill="#fff"/></svg>
+  <svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#0B508B"/><path d="M32 14v36M14 32h36" stroke="#1866B0" stroke-width="9" stroke-linecap="round"/><circle cx="32" cy="32" r="5" fill="#fff"/></svg>
   <div><b>Panel de la revista</b><small id="nombre-sitio"></small></div>
   <div class="acc oculto" id="acciones-barra">
     <a class="boton b-chico" href="/" target="_blank" rel="noopener">Ver la web</a>
@@ -844,7 +844,7 @@ $('btn-vista-art').onclick = function () {
   if (pdfPendiente) a.pdf = '';
   var html = F.paginaArticulo(estado.sitio, estado.numeros, a);
   html = html.replace('<head>', '<head><base href="' + location.origin + '/">');
-  html = html.replace('<body>', '<body><div style="background:#14A38B;color:#fff;text-align:center;padding:8px;font-weight:700;font-family:sans-serif">VISTA PREVIA — todavía no está publicada' + (pdfPendiente ? ' (el PDF se verá cuando la publique)' : '') + '</div>');
+  html = html.replace('<body>', '<body><div style="background:#1866B0;color:#fff;text-align:center;padding:8px;font-weight:700;font-family:sans-serif">VISTA PREVIA — todavía no está publicada' + (pdfPendiente ? ' (el PDF se verá cuando la publique)' : '') + '</div>');
   var w = window.open('', '_blank');
   if (!w) { aviso('aviso-editor', 'error', 'El navegador bloqueó la vista previa. Permita las ventanas emergentes para este sitio.'); return; }
   w.document.open(); w.document.write(html); w.document.close();
